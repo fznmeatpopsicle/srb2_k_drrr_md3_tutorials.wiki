@@ -10,7 +10,7 @@ First you'll need Blender. While the needed export addon works with any version 
 ## Getting and installing the MD3 addon
 To get the required addon, which has been customized specifically for use with SRB2/K/DRRR, you can either get it from the [source here](https://github.com/fznmeatpopsicle/io_export_md3_srb2/releases), or download it from the common resource folder [right here](https://github.com/fznmeatpopsicle/srb2_k_drrr_md3_tutorials/tree/main/common).
 
-Open up Blender and go to preferences:
+To install the addon, open up Blender and go to preferences:
 
 ![](https://github.com/fznmeatpopsicle/srb2_k_drrr_md3_tutorials/blob/main/wikiimages/addon_01.png)
 
